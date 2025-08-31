@@ -1,0 +1,71 @@
+.calculator-container {
+  width: 350px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: "Roboto", sans-serif;
+}
+
+.display-screen {
+  background-color: #e0e0e0;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: right;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.input {
+  font-size: 24px;
+  color: #666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.result {
+  font-size: 48px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 5px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.equals {
+  grid-column: span 2;
+}
+
+/* Common Converter Styles */
+.result-area {
+  width: 100%;
+  margin-top: 15px;
+}
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  width: 100%;
+}
+.result-label {
+  font-size: 20px;
+  color: #666;
+}
+.result-value {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+}
